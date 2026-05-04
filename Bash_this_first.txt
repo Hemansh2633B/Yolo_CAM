@@ -1,0 +1,5 @@
+#choosing the model (using nano model for low end System)
+"yolo export model=yolov8n.pt format=onnx"
+
+#Exporting to onnx type
+"yolo export model=yolov8n.pt format=onnx imgsz=320"
